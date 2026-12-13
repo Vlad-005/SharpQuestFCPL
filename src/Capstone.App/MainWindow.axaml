@@ -2,8 +2,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         x:Class="Capstone.App.MainWindow"
         Title="Inventory Chest"
-        Width="900"
-        Height="600"
+        Width="1180"
+        Height="680"
         WindowStartupLocation="CenterScreen">
   <Grid>
     <Grid.RowDefinitions>
@@ -12,45 +12,58 @@
     </Grid.RowDefinitions>
 
     <Border Grid.Row="0" Padding="14" Background="#171717">
-      <Grid>
+      <Grid ColumnDefinitions="*,110" ColumnSpacing="12">
         <TextBlock Text="Inventory Chest"
+                   Grid.Column="0"
                    Foreground="White"
                    FontSize="20"
                    FontWeight="Bold"
                    VerticalAlignment="Center" />
         <Button x:Name="InventoryButton"
+                Grid.Column="1"
                 Content="Inventory"
-                HorizontalAlignment="Right"
                 Width="110"
                 Height="36" />
       </Grid>
     </Border>
 
     <Grid Grid.Row="1" Background="#252525">
+      <Image Source="avares://Capstone.App/Assets/dungeon-background.png"
+             Stretch="UniformToFill"
+             Opacity="0.9" />
+
       <Button x:Name="ChestButton"
               Width="220"
-              Height="180"
+              Height="200"
               HorizontalAlignment="Center"
-              VerticalAlignment="Center"
+              VerticalAlignment="Bottom"
+              Margin="0,0,0,20"
               Padding="0"
-              BorderThickness="4"
-              BorderBrush="#A07840"
-              CornerRadius="12"
-              Background="#6B4A2A">
-        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="8">
-          <TextBlock Text="CHEST"
-                     Foreground="#FFF1C4"
-                     FontSize="24"
-                     FontWeight="Bold"
-                     HorizontalAlignment="Center" />
-          <TextBlock x:Name="ChestCountText"
-                     Foreground="White"
-                     HorizontalAlignment="Center" />
-        </StackPanel>
+              BorderThickness="0"
+              BorderBrush="Transparent"
+              Background="Transparent">
+        <Grid>
+          <Image Source="avares://Capstone.App/Assets/chest.png"
+                 Stretch="Uniform" />
+          <Border Background="#CC171717"
+                  VerticalAlignment="Bottom"
+                  Padding="6">
+            <StackPanel HorizontalAlignment="Center" Spacing="3">
+              <TextBlock Text="CHEST"
+                         Foreground="#FFF1C4"
+                         FontSize="18"
+                         FontWeight="Bold"
+                         HorizontalAlignment="Center" />
+              <TextBlock x:Name="ChestCountText"
+                         Foreground="White"
+                         HorizontalAlignment="Center" />
+            </StackPanel>
+          </Border>
+        </Grid>
       </Button>
 
       <Border x:Name="InventoryPanel"
-              Width="330"
+              Width="440"
               HorizontalAlignment="Right"
               VerticalAlignment="Stretch"
               Margin="0,20,20,20"
@@ -62,96 +75,295 @@
         <Grid Margin="16">
           <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
             <RowDefinition Height="Auto" />
           </Grid.RowDefinitions>
 
           <TextBlock Grid.Row="0"
-                     Text="Inventory"
+                     Text="Player Inventory"
                      Foreground="White"
                      FontSize="18"
                      FontWeight="Bold"
                      Margin="0,0,0,10" />
 
-          <Grid Grid.Row="1">
-            <ListBox x:Name="InventoryList"
-                     Background="#2A2A2A"
-                     BorderBrush="#555"
-                     Margin="0" />
+          <Grid Grid.Row="1" ColumnDefinitions="*,150" ColumnSpacing="8" Margin="0,0,0,8">
+            <TextBox x:Name="InventorySearchBox"
+                     Grid.Column="0"
+                     Watermark="Search inventory..."
+                     VerticalAlignment="Center" />
+            <ComboBox x:Name="InventoryCategoryFilter"
+                      Grid.Column="1"
+                      VerticalAlignment="Center" />
+          </Grid>
+
+          <ListBox x:Name="InventoryList"
+                   Grid.Row="2"
+                   Background="#2A2A2A"
+                   BorderBrush="#555" />
+
+          <TextBlock x:Name="InventoryDetailsText"
+                     Grid.Row="3"
+                     Text="Select an item to see its details."
+                     Foreground="#DDDDDD"
+                     TextWrapping="Wrap"
+                     Margin="0,8,0,0" />
+
+          <Grid Grid.Row="4" ColumnDefinitions="*,Auto" ColumnSpacing="8" Margin="0,8,0,0">
+            <TextBlock x:Name="InventoryStatusText"
+                       Grid.Column="0"
+                       Foreground="#FFC66D"
+                       TextWrapping="Wrap"
+                       VerticalAlignment="Center" />
+            <Button x:Name="EquipSelectedButton"
+                    Grid.Column="1"
+                    Content="Equip selected" />
           </Grid>
 
           <Button x:Name="CloseInventoryButton"
-                  Grid.Row="2"
+                  Grid.Row="5"
                   Content="Close"
                   Margin="0,12,0,0"
                   HorizontalAlignment="Stretch" />
         </Grid>
       </Border>
 
-      <Border x:Name="ChestPanel"
-              Width="430"
-              HorizontalAlignment="Right"
+      <Border x:Name="CharacterPanel"
+              Width="420"
+              HorizontalAlignment="Left"
               VerticalAlignment="Stretch"
-              Margin="0,20,20,20"
+              Margin="36,20,0,20"
               Background="#202020"
               CornerRadius="10"
               BorderBrush="#555"
               BorderThickness="1"
               IsVisible="False">
-        <Grid Margin="16">
-          <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="Auto" />
-          </Grid.RowDefinitions>
-
+        <Grid Margin="12" RowDefinitions="Auto,*,Auto">
           <TextBlock Grid.Row="0"
-                     Text="Chest Inventory"
+                     Text="Character Equipment"
                      Foreground="White"
                      FontSize="18"
                      FontWeight="Bold"
                      Margin="0,0,0,10" />
 
           <Grid Grid.Row="1">
-            <Grid.ColumnDefinitions>
-              <ColumnDefinition Width="*" />
-              <ColumnDefinition Width="*" />
-            </Grid.ColumnDefinitions>
-
-            <StackPanel Grid.Column="0" Margin="0,0,8,0" Spacing="8">
-              <TextBlock Text="My Inventory"
-                         Foreground="White"
-                         FontWeight="Bold" />
-              <ListBox x:Name="ChestDepositList"
-                       Background="#2A2A2A"
-                       BorderBrush="#555"
-                       Height="320" />
-            </StackPanel>
-
-            <StackPanel Grid.Column="1" Margin="8,0,0,0" Spacing="8">
-              <TextBlock Text="Chest"
-                         Foreground="White"
-                         FontWeight="Bold" />
-              <ListBox x:Name="ChestList"
-                       Background="#2A2A2A"
-                       BorderBrush="#555"
-                       Height="320" />
-            </StackPanel>
+            <Border Background="#666666" CornerRadius="8" />
+            <Image Source="avares://Capstone.App/Assets/character-outline.png"
+                   Stretch="Uniform"
+                   Margin="74,84,0,4" />
+            <Grid ColumnDefinitions="*,2*,*"
+                  RowDefinitions="Auto,*,*"
+                  RowSpacing="12"
+                  ColumnSpacing="8">
+            <Button x:Name="HeadSlotButton"
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    MinHeight="64"
+                    Width="100"
+                    HorizontalAlignment="Center"
+                    Padding="4">
+              <StackPanel HorizontalAlignment="Center" Spacing="4">
+                <Image x:Name="HeadSlotImage"
+                       Source="avares://Capstone.App/Assets/helmet.png"
+                       Width="52"
+                       Height="44"
+                       Stretch="Uniform"
+                       IsVisible="False" />
+                <TextBlock x:Name="HeadSlotText"
+                           Text="HEAD&#x0a;Empty"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+              </StackPanel>
+            </Button>
+            <Button x:Name="RangedSlotButton"
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    MinHeight="76"
+                    Width="100"
+                    HorizontalAlignment="Center"
+                    Padding="4">
+              <StackPanel HorizontalAlignment="Center" Spacing="4">
+                <Image x:Name="RangedSlotImage"
+                       Source="avares://Capstone.App/Assets/bow.png"
+                       Width="52"
+                       Height="44"
+                       Stretch="Uniform"
+                       IsVisible="False" />
+                <TextBlock x:Name="RangedSlotText"
+                           Text="RANGED&#x0a;Empty"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+              </StackPanel>
+            </Button>
+            <Button x:Name="MainHandSlotButton"
+                    Grid.Row="1"
+                    Grid.Column="2"
+                    MinHeight="76"
+                    Width="100"
+                    HorizontalAlignment="Center"
+                    Padding="4">
+              <StackPanel HorizontalAlignment="Center" Spacing="4">
+                <Image x:Name="MainHandSlotImage"
+                       Source="avares://Capstone.App/Assets/dagger.png"
+                       Width="52"
+                       Height="44"
+                       Stretch="Uniform"
+                       IsVisible="False" />
+                <TextBlock x:Name="MainHandSlotText"
+                           Text="MAIN HAND&#x0a;Empty"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+              </StackPanel>
+            </Button>
+            <Button x:Name="ShieldSlotButton"
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    MinHeight="76"
+                    Width="100"
+                    HorizontalAlignment="Center"
+                    Padding="4">
+              <StackPanel HorizontalAlignment="Center" Spacing="4">
+                <Image x:Name="ShieldSlotImage"
+                       Source="avares://Capstone.App/Assets/shield.png"
+                       Width="52"
+                       Height="44"
+                       Stretch="Uniform"
+                       IsVisible="False" />
+                <TextBlock x:Name="ShieldSlotText"
+                           Text="SHIELD&#x0a;Empty"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+              </StackPanel>
+            </Button>
+            <Button x:Name="BodySlotButton"
+                    Grid.Row="2"
+                    Grid.Column="2"
+                    MinHeight="76"
+                    Width="112"
+                    HorizontalAlignment="Center"
+                    Padding="4">
+              <StackPanel HorizontalAlignment="Center" Spacing="4">
+                <Image x:Name="BodySlotImage"
+                       Source="avares://Capstone.App/Assets/body-armor.png"
+                       Width="52"
+                       Height="44"
+                       Stretch="Uniform"
+                       IsVisible="False" />
+                <TextBlock x:Name="BodySlotText"
+                           Text="BODY&#x0a;Empty"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+              </StackPanel>
+            </Button>
+            <Button x:Name="ArrowsSlotButton"
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    MinHeight="64"
+                    Width="100"
+                    HorizontalAlignment="Center"
+                    Padding="4">
+              <StackPanel HorizontalAlignment="Center" Spacing="4">
+                <Image x:Name="ArrowsSlotImage"
+                       Source="avares://Capstone.App/Assets/arrows.png"
+                       Width="52"
+                       Height="44"
+                       Stretch="Uniform"
+                       IsVisible="False" />
+                <TextBlock x:Name="ArrowsSlotText"
+                           Text="ARROWS&#x0a;Empty"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap" />
+              </StackPanel>
+            </Button>
+            </Grid>
           </Grid>
 
-          <Grid Grid.Row="2"
-                ColumnDefinitions="*,*,*"
-                ColumnSpacing="8"
-                Margin="0,12,0,0">
-            <Button x:Name="DepositButton"
-                    Grid.Column="0"
-                    Content="Deposit" />
-            <Button x:Name="WithdrawButton"
-                    Grid.Column="1"
-                    Content="Withdraw" />
-            <Button x:Name="CloseChestButton"
-                    Grid.Column="2"
-                    Content="Close" />
+          <TextBlock Grid.Row="2"
+                     Text="Click an equipped slot to unequip it."
+                     Foreground="#BDBDBD"
+                     Margin="0,10,0,0" />
+        </Grid>
+      </Border>
+
+      <Border x:Name="ChestPanel"
+              HorizontalAlignment="Stretch"
+              VerticalAlignment="Stretch"
+              Margin="20"
+              Background="#202020"
+              CornerRadius="10"
+              BorderBrush="#555"
+              BorderThickness="1"
+              IsVisible="False">
+        <Grid Margin="16" RowDefinitions="Auto,*">
+          <TextBlock Grid.Row="0"
+                     Text="Chest and Player Inventory"
+                     Foreground="White"
+                     FontSize="18"
+                     FontWeight="Bold"
+                     Margin="0,0,0,12" />
+
+          <Grid Grid.Row="1" ColumnDefinitions="*,*" ColumnSpacing="16">
+            <Grid Grid.Column="0"
+                  RowDefinitions="Auto,Auto,*,Auto,Auto"
+                  RowSpacing="8">
+              <TextBlock Grid.Row="0"
+                         Text="Chest"
+                         Foreground="#FFF1C4"
+                         FontWeight="Bold" />
+              <Grid Grid.Row="1" ColumnDefinitions="*,150" ColumnSpacing="8">
+                <TextBox x:Name="ChestSearchBox"
+                         Grid.Column="0"
+                         Watermark="Search chest..."
+                         VerticalAlignment="Center" />
+                <ComboBox x:Name="ChestCategoryFilter"
+                          Grid.Column="1"
+                          VerticalAlignment="Center" />
+              </Grid>
+              <ListBox x:Name="ChestItemsList"
+                       Grid.Row="2"
+                       Background="#2A2A2A"
+                       BorderBrush="#555" />
+              <TextBlock x:Name="ChestDetailsText"
+                         Grid.Row="3"
+                         Text="Select an item to see its details."
+                         Foreground="#DDDDDD"
+                         TextWrapping="Wrap" />
+              <Button x:Name="WithdrawButton"
+                      Grid.Row="4"
+                      Content="Withdraw selected stack" />
+            </Grid>
+
+            <Grid Grid.Column="1"
+                  RowDefinitions="Auto,Auto,*,Auto,Auto"
+                  RowSpacing="8">
+              <TextBlock Grid.Row="0"
+                         Text="Player Inventory"
+                         Foreground="White"
+                         FontWeight="Bold" />
+              <Grid Grid.Row="1" ColumnDefinitions="*,150" ColumnSpacing="8">
+                <TextBox x:Name="TransferInventorySearchBox"
+                         Grid.Column="0"
+                         Watermark="Search inventory..."
+                         VerticalAlignment="Center" />
+                <ComboBox x:Name="TransferInventoryCategoryFilter"
+                          Grid.Column="1"
+                          VerticalAlignment="Center" />
+              </Grid>
+              <ListBox x:Name="TransferInventoryList"
+                       Grid.Row="2"
+                       Background="#2A2A2A"
+                       BorderBrush="#555" />
+              <TextBlock x:Name="TransferInventoryDetailsText"
+                         Grid.Row="3"
+                         Text="Select an item to see its details."
+                         Foreground="#DDDDDD"
+                         TextWrapping="Wrap" />
+              <Button x:Name="DepositButton"
+                      Grid.Row="4"
+                      Content="Deposit selected stack" />
+            </Grid>
           </Grid>
         </Grid>
       </Border>

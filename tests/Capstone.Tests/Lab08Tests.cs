@@ -45,6 +45,32 @@ public class Lab08Tests
                 Assert.Equal(saved.GetType(), restored!.GetType());
                 Assert.Equal(saved.DisplayName, restored.DisplayName);
             }
+
+        }
+        finally
+        {
+            DeleteTempFolder(path);
+        }
+    }
+
+    [Fact]
+    public async Task Save_and_load_preserve_equipment_slots_and_ammunition()
+    {
+        var path = NewTempPath();
+        var inventory = new Inventory();
+        inventory.AddToStack(new Armor("helmet", "Iron Helm", equipmentSlot: EquipmentSlot.Head));
+        inventory.AddToStack(new Weapon("bow", "Hunting Bow", equipmentSlot: EquipmentSlot.Ranged));
+        inventory.AddToStack(new ArrowStack("arrows", "Iron Arrows"), 12);
+
+        try
+        {
+            await _wiring.SaveAsync(inventory, path);
+            var loaded = Assert.IsType<Inventory>(await _wiring.LoadAsync(path));
+
+            Assert.Equal(EquipmentSlot.Head, Assert.IsType<Armor>(loaded.FindById("helmet")).Slot);
+            Assert.Equal(EquipmentSlot.Ranged, Assert.IsType<Weapon>(loaded.FindById("bow")).Slot);
+            Assert.Equal(EquipmentSlot.Arrows, Assert.IsType<ArrowStack>(loaded.FindById("arrows")).Slot);
+            Assert.Equal(12, loaded.Stacks.Single(stack => stack.Item.Id == "arrows").Quantity);
         }
         finally
         {

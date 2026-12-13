@@ -9,4 +9,6 @@ public record ItemDTO
     public ItemCategory? Category { get; set; }
 
     public int? RequiredLevel { get; set; }
+
+    public EquipmentSlot? EquipmentSlot { get; set; }
 }

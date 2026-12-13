@@ -75,7 +75,8 @@ public class Inventory : IItemStore, IInventory, IEnumerable<IItem>
         if (existing.Item is not Item existingItem ||
             existingItem.DisplayName != item.DisplayName ||
             existingItem.Category != item.Category ||
-            existingItem.RequiredLevel != item.RequiredLevel)
+            existingItem.RequiredLevel != item.RequiredLevel ||
+            existingItem.Slot != item.Slot)
         {
             throw new ArgumentException("An item with the same Id but different item data is already in the inventory.",
                 nameof(item));

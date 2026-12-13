@@ -22,7 +22,8 @@ public class InventoryMapper : IItemMapper
             Id = item.Id,
             DisplayName = item.DisplayName,
             Category = gameItem?.Category ?? ItemCategory.Consumable,
-            RequiredLevel = gameItem?.RequiredLevel ?? 0
+            RequiredLevel = gameItem?.RequiredLevel ?? 0,
+            EquipmentSlot = gameItem?.Slot
         };
         return JsonSerializer.Serialize(dto, JsonOptions);
     }
@@ -39,7 +40,8 @@ public class InventoryMapper : IItemMapper
                 string.IsNullOrWhiteSpace(dto.Id) ||
                 string.IsNullOrWhiteSpace(dto.DisplayName) ||
                 dto.RequiredLevel < 0 ||
-                (dto.Category is { } category && !Enum.IsDefined(category)))
+                (dto.Category is { } category && !Enum.IsDefined(category)) ||
+                (dto.EquipmentSlot is { } slotValue && !Enum.IsDefined(slotValue)))
             {
                 return null;
             }
@@ -47,12 +49,15 @@ public class InventoryMapper : IItemMapper
             var id = dto.Id;
             var displayName = dto.DisplayName;
             var requiredLevel = dto.RequiredLevel ?? 0;
+            var slot = dto.EquipmentSlot;
 
             return (dto.Category ?? ItemCategory.Consumable) switch
             {
-                ItemCategory.Weapon => new Weapon(id, displayName, requiredLevel),
-                ItemCategory.Armor => new Armor(id, displayName, requiredLevel),
+                ItemCategory.Weapon => new Weapon(id, displayName, requiredLevel, slot ?? EquipmentSlot.MainHand),
+                ItemCategory.Armor => new Armor(id, displayName, requiredLevel, slot ?? EquipmentSlot.Body),
                 ItemCategory.Consumable => new Consumable(id, displayName, requiredLevel),
+                ItemCategory.Ammunition when slot is EquipmentSlot.Arrows
+                    => new ArrowStack(id, displayName, requiredLevel),
                 _ => null
             };
         }

@@ -41,6 +41,7 @@ public sealed class Lab08Wiring : ILab08Wiring
                 DisplayName = stack.Item.DisplayName,
                 Kind = GetKind(stack.Item),
                 RequiredLevel = stack.Item is Item item ? item.RequiredLevel : null,
+                EquipmentSlot = stack.Item is Item equipmentItem ? equipmentItem.Slot : null,
                 Quantity = stack.Quantity
             }).ToArray());
 
@@ -99,9 +100,14 @@ public sealed class Lab08Wiring : ILab08Wiring
 
                 Item item = row.Kind switch
                 {
-                    InventoryItemKind.Weapon => new Weapon(row.Id, row.DisplayName, row.RequiredLevel.Value),
-                    InventoryItemKind.Armor => new Armor(row.Id, row.DisplayName, row.RequiredLevel.Value),
+                    InventoryItemKind.Weapon => new Weapon(
+                        row.Id, row.DisplayName, row.RequiredLevel.Value,
+                        row.EquipmentSlot ?? EquipmentSlot.MainHand),
+                    InventoryItemKind.Armor => new Armor(
+                        row.Id, row.DisplayName, row.RequiredLevel.Value,
+                        row.EquipmentSlot ?? EquipmentSlot.Body),
                     InventoryItemKind.Consumable => new Consumable(row.Id, row.DisplayName, row.RequiredLevel.Value),
+                    InventoryItemKind.Ammunition => new ArrowStack(row.Id, row.DisplayName, row.RequiredLevel.Value),
                     _ => throw new InvalidDataException("The inventory file contains an unknown item kind.")
                 };
 
@@ -133,6 +139,7 @@ public sealed class Lab08Wiring : ILab08Wiring
         Weapon => InventoryItemKind.Weapon,
         Armor => InventoryItemKind.Armor,
         Consumable => InventoryItemKind.Consumable,
+        ArrowStack => InventoryItemKind.Ammunition,
         _ => throw new ArgumentException("The inventory contains an unsupported item kind.", nameof(item))
     };
 
@@ -144,6 +151,7 @@ public sealed class Lab08Wiring : ILab08Wiring
         public string? DisplayName { get; init; }
         public InventoryItemKind Kind { get; init; }
         public int? RequiredLevel { get; init; }
+        public EquipmentSlot? EquipmentSlot { get; init; }
         public int? Quantity { get; init; }
     }
 
@@ -151,6 +159,7 @@ public sealed class Lab08Wiring : ILab08Wiring
     {
         Weapon,
         Armor,
-        Consumable
+        Consumable,
+        Ammunition
     }
 }

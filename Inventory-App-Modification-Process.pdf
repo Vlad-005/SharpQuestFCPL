@@ -1,0 +1,449 @@
+%PDF-1.4
+%SharpQuestFCPL ‚„œ”ft
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 3152 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.160 0.240 rg BT /F2 23.00 Tf 48.00 759.00 Td (SharpQuestFCPL Inventory Manager) Tj ET
+0.220 0.310 0.400 rg BT /F1 12.00 Tf 48.00 736.00 Td (Modification process, implementation map, and representative code excerpts) Tj ET
+0.380 0.420 0.460 rg BT /F4 8.50 Tf 48.00 721.00 Td (Prepared 13 December 2026 | Project: Vlad-005/SharpQuestFCPL) Tj ET
+q 0.91 0.94 0.97 rg 48 649.00 499 68.00 re f Q
+q 0.18 0.40 0.58 RG 1.4 w 48 649.00 m 48 715.00 l S Q
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 701.00 Td (This report follows the requested work from Labs 10-12 through the inventory UI,) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 688.00 Td (persistence, equipment model, and supplied artwork. User requests are summarized in plain) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 675.00 Td (language; the file paths identify where each outcome was implemented. Snippets are) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 662.00 Td (representative excerpts from the current source, not complete files.) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 633.00 Td (Application architecture) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 617.50 Td (- Avalonia desktop UI: src/Capstone.App/MainWindow.axaml and MainWindow.axaml.cs.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 602.00 Td (- Domain, inventory rules, and SQLite persistence: src/Capstone.Core/Models and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 589.50 Td (  src/Capstone.Core/Wiring.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 574.00 Td (- Labs 10-12 web/API, database, and reflection contracts: contracts/SharpQuest.Contracts) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 561.50 Td (  and src/Capstone.Api.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 546.00 Td (- Automated tests: contracts/SharpQuest.Contracts.Tests and tests/Capstone.Tests.) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 524.00 Td (Request timeline) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 508.50 Td (- Implement Labs 10-12; diagnose why Capstone.App stopped building after sq.sh update;) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 496.00 Td (  add project-owned tests.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 480.50 Td (- Persist item quantities; add item search/category filtering; make Inventory and Chest) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 468.00 Td (  the only storage choices, with independent filters and deposit/withdraw.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 452.50 Td (- Add six equipment slots with type restrictions, persistence, starter items, and slot) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 440.00 Td (  artwork.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 424.50 Td (- Integrate the dungeon background, chest image, and character outline; iterate on) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 412.00 Td (  layout, color, size, and icon placement.) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 1 of 8) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 6 0 R >>
+endobj
+9 0 obj
+<< /Length 6650 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (1. Labs 10-12, test coverage, and the app build issue) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 740.00 Td (Request: implement the new contracts and explain them) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 724.00 Td (Lab 10 added the HTTP API contract; Lab 11 added SQLite-backed persistence and one-to-many) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 711.00 Td (groups; Lab 12 added reflection-based property labels and a small marked-method runner. The) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 698.00 Td (API entry point is in src/Capstone.Api/Program.cs; endpoint mapping is in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 685.00 Td (src/Capstone.Api/Wiring/Lab10Wiring.cs; the core implementations are in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 672.00 Td (src/Capstone.Core/Wiring/Lab11Wiring.cs and Lab12Wiring.cs.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 658.00 Td (src/Capstone.Api/Program.cs) Tj ET
+q 0.95 0.96 0.97 rg 48 571.00 499 84.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 571.00 499 84.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 644.00 Td (var builder = WebApplication.CreateBuilder\(args\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 634.00 Td (var wiring = new Lab10Wiring\(\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 624.00 Td (wiring.AddServices\(builder.Services\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 614.00 Td () Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 604.00 Td (var app = builder.Build\(\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 594.00 Td (wiring.MapEndpoints\(app\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 584.00 Td (app.Run\(\);) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 554.00 Td (Lab 10 exposes GET /items and GET /items/{id}; POST and DELETE require the configured) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 541.00 Td (X-Api-Key. Lab 11 opens a SQLite database with migrations and validates existing database) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 528.00 Td (files. Lab 12 reads attributes from model properties and executes marked checks. The contracts) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 515.00 Td (describe these expectations in contracts/SharpQuest.Contracts/Lab10/Lab10.cs, Lab11/Lab11.cs,) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 502.00 Td (and Lab12/Lab12.cs.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 488.00 Td (Representative Lab 12 reflection code | src/Capstone.Core/Wiring/Lab12Wiring.cs) Tj ET
+q 0.95 0.96 0.97 rg 48 411.00 499 74.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 411.00 499 74.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 474.00 Td (var attribute = property.GetCustomAttributes\(LabelAttribute, inherit: true\).FirstOrDefault\(\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 464.00 Td (if \(attribute is null\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 454.00 Td (    continue;) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 444.00 Td (var label = labelProperty?.GetValue\(attribute\) as string ?? "";) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 434.00 Td (var value = property.GetValue\(item\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 424.00 Td (rows.Add\(new DetailRow\(label, value is null ? "" : value.ToString\(\) ?? ""\)\);) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 388.00 Td (Request: add tests for the new contracts) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 372.00 Td (Project-owned tests were added under tests/Capstone.Tests/Lab10Tests.cs, Lab11Tests.cs, and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 359.00 Td (Lab12Tests.cs. Lab 10 tests start a real local HTTP server and assert statuses, API-key) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 346.00 Td (behavior, JSON, and missing IDs. Contract tests also live in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 333.00 Td (contracts/SharpQuest.Contracts.Tests/Lab10, Lab11, and Lab12.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 319.00 Td (tests/Capstone.Tests/Lab10Tests.cs) Tj ET
+q 0.95 0.96 0.97 rg 48 242.00 499 74.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 242.00 499 74.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 305.00 Td (var noKey = await api.Client.PostAsync\(ApiConventions.ItemsRoute, unauthorized, cancellationToken\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 295.00 Td (Assert.Equal\(HttpStatusCode.Unauthorized, noKey.StatusCode\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 285.00 Td () Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 275.00 Td (var created = await api.Client.PostAsync\(ApiConventions.ItemsRoute, authorized, cancellationToken\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 265.00 Td (Assert.Equal\(HttpStatusCode.Created, created.StatusCode\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 255.00 Td (Assert.NotNull\(created.Headers.Location\);) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 219.00 Td (Request: explain the Capstone.App failure after sq.sh update) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 203.00 Td (The diagnosis was a package-version resolution issue, not a break in the Avalonia window) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 190.00 Td (source: the update removed the local Avalonia version pins used by central package management.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 177.00 Td (The fix was to keep the Avalonia versions in Directory.Packages.local.props, while) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 164.00 Td (Capstone.App.csproj continues to reference the packages by name.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 150.00 Td (Directory.Packages.local.props) Tj ET
+q 0.95 0.96 0.97 rg 48 103.00 499 44.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 103.00 499 44.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 136.00 Td (<PackageVersion Include="Avalonia" Version="11.3.8" />) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 126.00 Td (<PackageVersion Include="Avalonia.Desktop" Version="11.3.8" />) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 116.00 Td (<PackageVersion Include="Avalonia.Themes.Fluent" Version="11.3.8" />) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 86.00 Td (This local override restored dependency resolution and allowed the app to build again without) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 73.00 Td (rewriting its UI implementation.) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 2 of 8) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 8 0 R >>
+endobj
+11 0 obj
+<< /Length 4992 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (2. Quantity persistence, search, and category filters) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 740.00 Td (Request: fix the quantity field and support searching/filtering) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 724.00 Td (Stack quantities are stored in SQLite rather than being lost when the app closes.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 711.00 Td (InventoryItemEntity.Quantity is configured as a required column with a default of 1 in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 698.00 Td (src/Capstone.Core/Models/InventoryDbEntities.cs. The PersistStackQuantities migration upgrades) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 685.00 Td (existing databases while keeping old rows at quantity 1.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 671.00 Td (src/Capstone.Core/Models/InventoryDatabase.cs | AddToStack) Tj ET
+q 0.95 0.96 0.97 rg 48 584.00 499 84.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 584.00 499 84.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 657.00 Td (ArgumentOutOfRangeException.ThrowIfNegativeOrZero\(quantity\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 647.00 Td (var existing = _context.Items.Where\(e => e.Id == item.Id\).FirstOrDefault\(\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 637.00 Td (if \(existing is null\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 627.00 Td (    _context.Items.Add\(CreateEntity\(item, quantity\)\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 617.00 Td (else) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 607.00 Td (    existing.Quantity = checked\(existing.Quantity + quantity\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 597.00 Td (_context.SaveChanges\(\);) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 567.00 Td (Search and category matching are shared in src/Capstone.Core/Models/InventoryFilter.cs. The) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 554.00 Td (SearchMatcher makes the item-name search case- and diacritic-insensitive; a category filter is) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 541.00 Td (applied only when selected.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 527.00 Td (src/Capstone.Core/Models/InventoryFilter.cs) Tj ET
+q 0.95 0.96 0.97 rg 48 460.00 499 64.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 460.00 499 64.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 513.00 Td (return stacks) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 503.00 Td (    .Where\(stack => Search.Matches\(stack.Item.DisplayName, query\)\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 493.00 Td (    .Where\(stack => category is null) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 483.00 Td (                    || stack.Item is Item item && item.Category == category.Value\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 473.00 Td (    .ToArray\(\);) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 443.00 Td (Focused coverage is in tests/Capstone.Tests/InventoryFilterTests.cs: it checks) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 430.00 Td (case/diacritic-insensitive search, category selection, and preservation of stack quantity in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 417.00 Td (results.) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 395.00 Td (Request: put separate search and filter controls in each window) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 379.00 Td (MainWindow.axaml contains separate controls for the player Inventory panel, Chest list, and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 366.00 Td (player list shown during chest transfers. MainWindow.axaml.cs connects each TextBox and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 353.00 Td (ComboBox to RefreshLists and supplies each panel its own query and category. Item details) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 340.00 Td (include quantity.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 326.00 Td (MainWindow.axaml.cs | independent filtered lists) Tj ET
+q 0.95 0.96 0.97 rg 48 249.00 499 74.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 249.00 499 74.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 312.00 Td (InventoryList.ItemsSource = FilteredStacks\() Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 302.00 Td (    InventoryGroup, InventorySearchBox.Text,) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 292.00 Td (    InventoryCategoryFilter.SelectedItem as string\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 282.00 Td (ChestItemsList.ItemsSource = FilteredStacks\() Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 272.00 Td (    ChestGroup, ChestSearchBox.Text,) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 262.00 Td (    ChestCategoryFilter.SelectedItem as string\);) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 3 of 8) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 10 0 R >>
+endobj
+13 0 obj
+<< /Length 4534 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (3. Inventory and Chest workflow) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 740.00 Td (Request: keep only Inventory and Chest, with side-by-side transfer panels) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 724.00 Td (The app presents two named groups only: Inventory and Chest. The Inventory button opens the) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 711.00 Td (player inventory and character panel; the Chest button opens a two-column Chest/Player) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 698.00 Td (Inventory transfer view. Both columns have their own search and category controls. The) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 685.00 Td (relevant views and named controls are in src/Capstone.App/MainWindow.axaml.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 669.00 Td (The UI transfers a selected whole stack by assigning its group. Deposit and withdraw use the) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 656.00 Td (same persistent database instead of adding hidden or unselectable custom groups.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 643.00 Td (NormalizeGroups moves items from old nonstandard or missing groups into Inventory, then) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 630.00 Td (removes the other group definitions.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 616.00 Td (src/Capstone.App/MainWindow.axaml.cs | transfer handlers) Tj ET
+q 0.95 0.96 0.97 rg 48 449.00 499 164.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 449.00 499 164.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 602.00 Td (private void WithdrawClicked\(object? sender, RoutedEventArgs e\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 592.00 Td ({) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 582.00 Td (    if \(ChestItemsList.SelectedItem is not StorageEntry entry\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 572.00 Td (        return;) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 562.00 Td (    _inventory.Assign\(entry.Item.Id, InventoryGroup\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 552.00 Td (    RefreshLists\(\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 542.00 Td (}) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 532.00 Td () Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 522.00 Td (private void DepositClicked\(object? sender, RoutedEventArgs e\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 512.00 Td ({) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 502.00 Td (    if \(TransferInventoryList.SelectedItem is not InventoryEntry entry\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 492.00 Td (        return;) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 482.00 Td (    _inventory.Assign\(entry.Item.Id, ChestGroup\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 472.00 Td (    RefreshLists\(\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 462.00 Td (}) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 432.00 Td (Storage and group behavior is implemented in InventoryDatabase.cs. Assign changes an item to) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 419.00 Td (one group; moving an equipped item out of Inventory clears its equipped state. Chest count is) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 406.00 Td (the sum of stored stack quantities.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 392.00 Td (src/Capstone.Core/Models/InventoryDatabase.cs | group normalization in the app) Tj ET
+q 0.95 0.96 0.97 rg 48 305.00 499 84.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 305.00 499 84.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 378.00 Td (var allowed = new HashSet<string>\([InventoryGroup, ChestGroup], StringComparer.Ordinal\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 368.00 Td (foreach \(var item in _inventory.All\(\)\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 358.00 Td ({) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 348.00 Td (    var group = _inventory.GroupOf\(item.Id\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 338.00 Td (    if \(group is null || !allowed.Contains\(group\)\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 328.00 Td (        _inventory.Assign\(item.Id, InventoryGroup\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 318.00 Td (}) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 4 of 8) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 12 0 R >>
+endobj
+15 0 obj
+<< /Length 4294 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (4. Equipment model and persistence) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 740.00 Td (Request: six typed slots and no equipment slot for consumables) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 724.00 Td (EquipmentSlot is defined in src/Capstone.Core/Models/EquipmentSlot.cs: Head, Body, Shield,) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 711.00 Td (MainHand, Ranged, and Arrows. Armor accepts Head, Body, or Shield; Weapon accepts MainHand or) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 698.00 Td (Ranged; ArrowStack occupies Arrows; Consumable has no slot. Invalid combinations throw at) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 685.00 Td (construction time.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 671.00 Td (Armor and Weapon slot validation | src/Capstone.Core/Models/Armor.cs and Weapon.cs) Tj ET
+q 0.95 0.96 0.97 rg 48 564.00 499 104.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 564.00 499 104.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 657.00 Td (private static EquipmentSlot ValidateSlot\(EquipmentSlot slot\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 647.00 Td (    => slot is EquipmentSlot.Head or EquipmentSlot.Body or EquipmentSlot.Shield) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 637.00 Td (        ? slot) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 627.00 Td (        : throw new ArgumentOutOfRangeException\(nameof\(slot\)\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 617.00 Td () Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 607.00 Td (private static EquipmentSlot ValidateSlot\(EquipmentSlot slot\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 597.00 Td (    => slot is EquipmentSlot.MainHand or EquipmentSlot.Ranged) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 587.00 Td (        ? slot) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 577.00 Td (        : throw new ArgumentOutOfRangeException\(nameof\(slot\)\);) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 541.00 Td (Persistence rules) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 525.00 Td (src/Capstone.Core/Models/InventoryDatabase.cs persists EquipmentSlot and IsEquipped. Equipping) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 512.00 Td (is restricted to items in Inventory; replacement unequips the previous item in that slot.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 499.00 Td (src/Capstone.Core/Migrations/20261213120930_AddEquipmentSlots.cs adds the columns, backfills) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 486.00 Td (legacy weapons to MainHand and armor to Body, and creates a filtered unique index so only one) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 473.00 Td (item can be equipped per slot. The database is migrated on open.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 459.00 Td (tests/Capstone.Tests/EquipmentStoreTests.cs) Tj ET
+q 0.95 0.96 0.97 rg 48 392.00 499 64.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 392.00 499 64.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 445.00 Td (Assert.Throws<ArgumentOutOfRangeException>\(\(\) =>) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 435.00 Td (    new Armor\("wrong-armor", "Helmet", equipmentSlot: EquipmentSlot.MainHand\)\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 425.00 Td (Assert.Throws<ArgumentOutOfRangeException>\(\(\) =>) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 415.00 Td (    new Weapon\("wrong-weapon", "Sword", equipmentSlot: EquipmentSlot.Head\)\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 405.00 Td (Assert.Equal\(EquipmentSlot.Arrows, new ArrowStack\("arrows", "Arrows"\).Slot\);) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 375.00 Td (The same slot/ammunition data is preserved by InventoryMapper and Lab08Wiring JSON) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 362.00 Td (import/export. Tests cover invalid slot combinations, round-tripping, replacement,) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 349.00 Td (unequipping, and persistence after reopening the database.) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 5 of 8) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 14 0 R >>
+endobj
+17 0 obj
+<< /Length 4293 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (5. Equipment panel, starter items, and icon bindings) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 740.00 Td (Request: show the equipment beside Inventory and bind icons to equipped slots) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 724.00 Td (The equipment panel is declared in src/Capstone.App/MainWindow.axaml; event handlers and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 711.00 Td (RefreshEquipmentSlots/SetEquipmentSlot are in MainWindow.axaml.cs. A slot icon becomes visible) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 698.00 Td (only when an item is equipped there. Clicking an equipped slot unequips it; the Equip selected) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 685.00 Td (button equips a compatible item from Inventory.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 671.00 Td (MainWindow.axaml.cs | display behavior for an equipment slot) Tj ET
+q 0.95 0.96 0.97 rg 48 624.00 499 44.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 624.00 499 44.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 657.00 Td (text.Text = $"{label}\\n{item?.DisplayName ?? "Empty"}{quantity}";) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 647.00 Td (image.IsVisible = item is not null;) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 637.00 Td (button.IsEnabled = item is not null;) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 607.00 Td (Starter equipment is ensured per slot so older, non-empty databases can still offer usable) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 594.00 Td (gear. The defaults are Iron Sword, Leather Cap, Leather Armor, Wooden Shield, Hunting Bow, and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 581.00 Td (20 Wooden Arrows. The seed logic is in EnsureEquipmentStarter in MainWindow.axaml.cs.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 567.00 Td (MainWindow.axaml.cs | starter item guard) Tj ET
+q 0.95 0.96 0.97 rg 48 490.00 499 74.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 490.00 499 74.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 553.00 Td (var hasItemForSlot = _inventory.Stacks.Any\(stack =>) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 543.00 Td (    _inventory.GroupOf\(stack.Item.Id\) == InventoryGroup &&) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 533.00 Td (    stack.Item is Item inventoryItem && inventoryItem.Slot == item.Slot\);) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 523.00 Td (if \(hasItemForSlot || _inventory.FindById\(item.Id\) is not null\)) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 513.00 Td (    return;) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 503.00 Td (AddStartingStack\(item, quantity\);) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 467.00 Td (Icon mapping and weapon-type question) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 451.50 Td (- Head: helmet.png. Body: body-armor.png. Shield: shield.png.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 436.00 Td (- Main hand: dagger.png, used for the Iron Sword as requested. Ranged: bow.png.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 423.50 Td (  Ammunition: arrows.png.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 407.50 Td (The project has one generic Weapon model with a MainHand or Ranged slot; it does not define) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 394.50 Td (Dagger, Axe, or Mace item types. Therefore the dagger-shaped main-hand art is slot-based, not) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 381.50 Td (bound to a specific dagger item. Adding distinct axe/mace icons later would require weapon) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 368.50 Td (subtypes or an item-to-icon mapping.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 352.50 Td (Display PNGs live in src/Capstone.App/Assets. Original supplied icon files are kept under) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 339.50 Td (Assets/Sources, and Assets/ATTRIBUTION.txt records the creators visible in those source) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 326.50 Td (images.) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 6 of 8) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 16 0 R >>
+endobj
+19 0 obj
+<< /Length 4230 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (6. Scene artwork and the visual refinement history) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 740.00 Td (Request: use the room background, chest, and character outline) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 724.00 Td (The dungeon image is used as the main scene background. The chest image is displayed in the) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 711.00 Td (chest button; the character image sits behind the equipment slots. These resources are) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 698.00 Td (referenced in MainWindow.axaml and packaged by the AvaloniaResource include in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 685.00 Td (Capstone.App.csproj. Supplied source artwork is preserved under Assets/Sources.) Tj ET
+0.330 0.380 0.430 rg BT /F4 8.20 Tf 48.00 671.00 Td (MainWindow.axaml | scene background and chest placement) Tj ET
+q 0.95 0.96 0.97 rg 48 584.00 499 84.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 584.00 499 84.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 657.00 Td (<Image Source="avares://Capstone.App/Assets/dungeon-background.png") Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 647.00 Td (       Stretch="UniformToFill" />) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 637.00 Td (<Button x:Name="ChestButton") Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 627.00 Td (        VerticalAlignment="Bottom") Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 617.00 Td (        Margin="0,0,0,20") Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 607.00 Td (        BorderThickness="0") Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 597.00 Td (        Background="Transparent">) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 561.00 Td (Follow-up visual instructions and where they landed) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 545.50 Td (- Front-facing layout, arrows beside the head, and sword-right/shield-left labeling:) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 533.00 Td (  equipment layout in MainWindow.axaml and slot labels in MainWindow.axaml.cs.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 517.50 Td (- Chest lower on the floor/carpet and no yellow outline: ChestButton alignment, bottom) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 505.00 Td (  margin, and border properties in MainWindow.axaml.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 489.50 Td (- Character area gray and a little darker: the backing Border for the character area is) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 477.00 Td (  #666666 in MainWindow.axaml.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 461.50 Td (- Character panel moved right and slightly narrowed: CharacterPanel is Width=420 with) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 449.00 Td (  left Margin=36; the image is inset to leave space above the knight for the head slot.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 433.50 Td (- Knight black, armor slot below sword, knight centered under helmet:) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 421.00 Td (  character-outline.png is a black silhouette; BodySlotButton is row 2 / column 2) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 408.50 Td (  beneath MainHand; image margin is adjusted in MainWindow.axaml.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 393.00 Td (- Dola AI stamp black and still visible: the UI silhouette recolors the stamp black. The) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 380.50 Td (  unchanged supplied character image remains in Assets/Sources/character-outline.png.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 364.50 Td (The character panel background is intentionally medium gray rather than near-black, so the) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 351.50 Td (black silhouette remains legible. The current character and slot geometry is in the) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 338.50 Td (CharacterPanel Grid in MainWindow.axaml.) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 7 of 8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 18 0 R >>
+endobj
+21 0 obj
+<< /Length 4021 >>
+stream
+q 0.88 0.92 0.95 rg 0 808 595 34 re f Q
+BT /F2 8 Tf 48 821 Td (SHARPQUESTFCPL  |  INVENTORY APP MODIFICATION) Tj ET
+0.090 0.230 0.360 rg BT /F2 16.00 Tf 48.00 762.00 Td (7. How to use the finished interface) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 746.50 Td (- Click Inventory to open the player inventory and character equipment panel. Search and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 734.00 Td (  category filters affect only their own list.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 718.50 Td (- Select a compatible item in the inventory list and press Equip selected. Its slot) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 706.00 Td (  artwork appears; clicking the occupied slot unequips it.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 690.50 Td (- Click Chest to open the two side-by-side lists. Select a stack and use Deposit or) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 678.00 Td (  Withdraw; each side has independent filters.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 662.50 Td (- The app database is stored under the current user local application data directory at) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 650.00 Td (  SharpQuestFCPL/inventory.db. EF Core migrations preserve existing data.) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 628.00 Td (Validation recorded) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 612.00 Td (The project test run recorded during the equipment work passed 402 contract tests and 66) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 599.00 Td (project tests. Subsequent visual-only XAML and asset edits were validated with successful app) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 586.00 Td (builds, including the latest UI changes. No full test suite is claimed for every later artwork) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.30 Tf 48.00 573.00 Td (adjustment.) Tj ET
+q 0.95 0.96 0.97 rg 48 536.00 499 34.00 re f Q
+q 0.82 0.85 0.88 RG 0.5 w 48 536.00 499 34.00 re S Q
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 559.00 Td (dotnet build src/Capstone.App/Capstone.App.csproj --no-restore) Tj ET
+0.120 0.160 0.200 rg BT /F3 7.40 Tf 56.00 549.00 Td (dotnet test tests/Capstone.Tests/Capstone.Tests.csproj --no-restore) Tj ET
+0.160 0.300 0.420 rg BT /F2 11.50 Tf 48.00 513.00 Td (Implementation file index) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 497.50 Td (- Contracts and labs: contracts/SharpQuest.Contracts/Lab10, Lab11, Lab12;) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 485.00 Td (  contracts/SharpQuest.Contracts.Tests/Lab10, Lab11, Lab12.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 469.50 Td (- API: src/Capstone.Api/Program.cs and src/Capstone.Api/Wiring/Lab10Wiring.cs.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 454.00 Td (- Inventory UI: src/Capstone.App/MainWindow.axaml and MainWindow.axaml.cs.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 438.50 Td (- Models, persistence, filters, and equipment: src/Capstone.Core/Models; migrations in) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 426.00 Td (  src/Capstone.Core/Migrations.) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 410.50 Td (- Project-owned tests: tests/Capstone.Tests/Lab10Tests.cs, Lab11Tests.cs, Lab12Tests.cs,) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.20 Tf 56.00 398.00 Td (  InventoryFilterTests.cs, EquipmentStoreTests.cs, and Lab08Tests.cs.) Tj ET
+q 0.91 0.94 0.97 rg 48 339.00 499 55.00 re f Q
+q 0.18 0.40 0.58 RG 1.4 w 48 339.00 m 48 392.00 l S Q
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 378.00 Td (This document explains the delivered implementation, not a verbatim transcript. For) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 365.00 Td (current behavior, the source files above are authoritative; for icon attribution and) Tj ET
+0.120 0.140 0.170 rg BT /F1 9.00 Tf 58.00 352.00 Td (original art, see src/Capstone.App/Assets/ATTRIBUTION.txt and Assets/Sources/.) Tj ET
+q 0.78 G 48 42 m 547 42 l S Q
+0.38 0.42 0.46 rg BT /F1 8 Tf 48 27 Td (SharpQuestFCPL  |  Modification report  |  Page 8 of 8) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R >> >> /Contents 20 0 R >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000032 00000 n 
+0000000081 00000 n 
+0000000186 00000 n 
+0000000256 00000 n 
+0000000331 00000 n 
+0000000399 00000 n 
+0000000477 00000 n 
+0000003681 00000 n 
+0000003837 00000 n 
+0000010539 00000 n 
+0000010696 00000 n 
+0000015741 00000 n 
+0000015899 00000 n 
+0000020486 00000 n 
+0000020644 00000 n 
+0000024991 00000 n 
+0000025149 00000 n 
+0000029495 00000 n 
+0000029653 00000 n 
+0000033936 00000 n 
+0000034094 00000 n 
+0000038168 00000 n 
+trailer
+<< /Size 23 /Root 1 0 R >>
+startxref
+38326
+%%EOF

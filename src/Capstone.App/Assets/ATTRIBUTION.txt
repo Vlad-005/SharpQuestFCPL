@@ -1,0 +1,18 @@
+Equipment icons
+
+The original PNGs are kept in Sources/ with their creator credits intact:
+- Bow: Zpolariumz Zydanez, The Noun Project
+- Helmet: Muhammad Nur Auliady Pamungkas
+- Dagger (used for the Iron Sword slot): Ahmad Ishaq
+- Shield: Ahmad Roaayala, The Noun Project
+- Arrows: Joeleen Moy, The Noun Project
+- Body armor: Muhammad Nur Auliady Pamungkas
+
+The cropped PNGs in this directory are used by the app UI. Consult the corresponding
+original image in Sources/ for the credit embedded in the supplied artwork.
+The character outline is rendered as a black silhouette; its supplied original is
+preserved unchanged in Sources/character-outline.png.
+The visible Dola AI stamp is recolored black in the UI asset.
+
+The dungeon background, chest image, and character outline were also supplied by the
+project owner. Their unchanged source images are kept in Sources/.
