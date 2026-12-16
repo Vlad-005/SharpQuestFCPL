@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Capstone.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a331cdded69da9909e20161ed3e6f4171e04874")]
 [assembly: System.Reflection.AssemblyProductAttribute("Capstone.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Capstone.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,21 +1,21 @@
 {
   "format": 1,
   "restore": {
-    "/home/student/SharpQuest-2026-main/src/Capstone.Core/Capstone.Core.csproj": {}
+    "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/src/Capstone.Core/Capstone.Core.csproj": {}
   },
   "projects": {
-    "/home/student/SharpQuest-2026-main/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj": {
+    "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/student/SharpQuest-2026-main/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj",
+        "projectUniqueName": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj",
         "projectName": "SharpQuest.Contracts",
-        "projectPath": "/home/student/SharpQuest-2026-main/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj",
-        "packagesPath": "/home/student/.nuget/packages/",
-        "outputPath": "/home/student/SharpQuest-2026-main/contracts/SharpQuest.Contracts/obj/",
+        "projectPath": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj",
+        "packagesPath": "/Users/frickadoodle/.nuget/packages/",
+        "outputPath": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/contracts/SharpQuest.Contracts/obj/",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "configFilePaths": [
-          "/home/student/.nuget/NuGet/NuGet.Config"
+          "/Users/frickadoodle/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -47,6 +47,9 @@
           "framework": "net9.0",
           "targetAlias": "net9.0",
           "centralPackageVersions": {
+            "Avalonia": "11.3.8",
+            "Avalonia.Desktop": "11.3.8",
+            "Avalonia.Themes.Fluent": "11.3.8",
             "Microsoft.Data.Sqlite": "9.0.20",
             "Microsoft.EntityFrameworkCore.Design": "9.0.20",
             "Microsoft.EntityFrameworkCore.Sqlite": "9.0.20",
@@ -68,11 +71,11 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.20, 9.0.20]"
+              "version": "[9.0.21, 9.0.21]"
             },
             {
               "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.20, 9.0.20]"
+              "version": "[9.0.21, 9.0.21]"
             }
           ],
           "frameworkReferences": {
@@ -83,22 +86,22 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/student/.dotnet/sdk/10.0.401/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/Users/frickadoodle/.dotnet/sdk/10.0.402/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "/home/student/SharpQuest-2026-main/src/Capstone.Core/Capstone.Core.csproj": {
+    "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/src/Capstone.Core/Capstone.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/student/SharpQuest-2026-main/src/Capstone.Core/Capstone.Core.csproj",
+        "projectUniqueName": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/src/Capstone.Core/Capstone.Core.csproj",
         "projectName": "Capstone.Core",
-        "projectPath": "/home/student/SharpQuest-2026-main/src/Capstone.Core/Capstone.Core.csproj",
-        "packagesPath": "/home/student/.nuget/packages/",
-        "outputPath": "/home/student/SharpQuest-2026-main/src/Capstone.Core/obj/",
+        "projectPath": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/src/Capstone.Core/Capstone.Core.csproj",
+        "packagesPath": "/Users/frickadoodle/.nuget/packages/",
+        "outputPath": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/src/Capstone.Core/obj/",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "configFilePaths": [
-          "/home/student/.nuget/NuGet/NuGet.Config"
+          "/Users/frickadoodle/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -111,8 +114,8 @@
             "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/student/SharpQuest-2026-main/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj": {
-                "projectPath": "/home/student/SharpQuest-2026-main/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj"
+              "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj": {
+                "projectPath": "/Users/frickadoodle/RiderProjects/SharpQuestFCPL/contracts/SharpQuest.Contracts/SharpQuest.Contracts.csproj"
               }
             }
           }
@@ -133,7 +136,27 @@
         "net9.0": {
           "framework": "net9.0",
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Data.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.20, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "target": "Package",
+              "version": "[9.0.20, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.20, )",
+              "versionCentrallyManaged": true
+            }
+          },
           "centralPackageVersions": {
+            "Avalonia": "11.3.8",
+            "Avalonia.Desktop": "11.3.8",
+            "Avalonia.Themes.Fluent": "11.3.8",
             "Microsoft.Data.Sqlite": "9.0.20",
             "Microsoft.EntityFrameworkCore.Design": "9.0.20",
             "Microsoft.EntityFrameworkCore.Sqlite": "9.0.20",
@@ -155,11 +178,11 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.20, 9.0.20]"
+              "version": "[9.0.21, 9.0.21]"
             },
             {
               "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.20, 9.0.20]"
+              "version": "[9.0.21, 9.0.21]"
             }
           ],
           "frameworkReferences": {
@@ -167,7 +190,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/student/.dotnet/sdk/10.0.401/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/Users/frickadoodle/.dotnet/sdk/10.0.402/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
